@@ -1,0 +1,20 @@
+{
+  "Colour Pull": "Farbanziehung",
+  "Colour circle": "Farbkreis",
+  "No anchor chosen": "Kein Anker ausgewählt",
+  "Drag the outline out to gather colours toward a hue, in to take it away, or round to turn it. Click it to put an anchor that keeps its colour while you move others. Ctrl keeps the hue, Shift moves finely, and a double-click removes an anchor.": "Ziehen Sie den Umriss nach außen, um Farben zu einem Farbton zu sammeln, nach innen, um ihn zu entfernen, oder im Kreis, um ihn zu drehen. Klicken Sie darauf, um einen Anker zu setzen, der seine Farbe hält, während Sie andere bewegen. Strg hält den Farbton, Umschalt bewegt fein, und ein Doppelklick entfernt einen Anker.",
+  "hue {hue}° · weight {weight}": "Farbton {hue}° · Gewicht {weight}",
+  "Picker": "Pipette",
+  "Click a colour on the photo to choose it on the circle": "Klicken Sie auf eine Farbe im Foto, um sie im Kreis auszuwählen",
+  "That colour is too close to grey to have a hue.": "Diese Farbe liegt zu nah an Grau, um einen Farbton zu haben.",
+  "The circle holds eight anchors. Double-click one to remove it.": "Der Kreis fasst höchstens acht Anker. Doppelklicken Sie auf einen, um ihn zu entfernen.",
+  "Red": "Rot",
+  "Orange": "Orange",
+  "Yellow": "Gelb",
+  "Lime": "Limette",
+  "Green": "Grün",
+  "Cyan": "Cyan",
+  "Blue": "Blau",
+  "Purple": "Lila",
+  "Magenta": "Magenta"
+}

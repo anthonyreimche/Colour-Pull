@@ -1,0 +1,20 @@
+{
+  "Colour Pull": "Attraction des couleurs",
+  "Colour circle": "Cercle des couleurs",
+  "No anchor chosen": "Aucune ancre choisie",
+  "Drag the outline out to gather colours toward a hue, in to take it away, or round to turn it. Click it to put an anchor that keeps its colour while you move others. Ctrl keeps the hue, Shift moves finely, and a double-click removes an anchor.": "Tirez le contour vers l'extérieur pour attirer les couleurs vers une teinte, vers l'intérieur pour la retirer, ou autour du cercle pour la faire tourner. Cliquez dessus pour poser une ancre qui garde sa couleur pendant que vous déplacez les autres. Ctrl garde la teinte, Maj déplace finement, et un double-clic supprime une ancre.",
+  "hue {hue}° · weight {weight}": "teinte {hue}° · poids {weight}",
+  "Picker": "Pipette",
+  "Click a colour on the photo to choose it on the circle": "Cliquez sur une couleur de la photo pour la choisir sur le cercle",
+  "That colour is too close to grey to have a hue.": "Cette couleur est trop proche du gris pour avoir une teinte.",
+  "The circle holds eight anchors. Double-click one to remove it.": "Le cercle contient huit ancres au maximum. Double-cliquez sur l'une d'elles pour la supprimer.",
+  "Red": "Rouge",
+  "Orange": "Orange",
+  "Yellow": "Jaune",
+  "Lime": "Citron vert",
+  "Green": "Vert",
+  "Cyan": "Cyan",
+  "Blue": "Bleu",
+  "Purple": "Violet",
+  "Magenta": "Magenta"
+}

@@ -1,0 +1,20 @@
+{
+  "Colour Pull": "色彩牽引",
+  "Colour circle": "色環",
+  "No anchor chosen": "未選擇錨點",
+  "Drag the outline out to gather colours toward a hue, in to take it away, or round to turn it. Click it to put an anchor that keeps its colour while you move others. Ctrl keeps the hue, Shift moves finely, and a double-click removes an anchor.": "向外拖曳輪廓可將顏色聚向某個色相，向內拖曳可去除該顏色，沿圓環拖曳可轉變它。按一下輪廓可放置錨點，在移動其他錨點時保持該顏色。按住 Ctrl 保持色相，按住 Shift 微調，按兩下可移除錨點。",
+  "hue {hue}° · weight {weight}": "色相 {hue}° · 權重 {weight}",
+  "Picker": "滴管",
+  "Click a colour on the photo to choose it on the circle": "按一下相片中的顏色，在色環上選取它",
+  "That colour is too close to grey to have a hue.": "此顏色太接近灰色，沒有色相。",
+  "The circle holds eight anchors. Double-click one to remove it.": "色環最多容納八個錨點。按兩下其中一個即可移除。",
+  "Red": "紅色",
+  "Orange": "橙色",
+  "Yellow": "黃色",
+  "Lime": "黃綠色",
+  "Green": "綠色",
+  "Cyan": "青色",
+  "Blue": "藍色",
+  "Purple": "紫色",
+  "Magenta": "洋紅色"
+}

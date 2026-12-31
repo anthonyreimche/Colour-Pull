@@ -1,0 +1,34 @@
+{
+  "id": "colour-pull",
+  "name": "Colour Pull",
+  "version": "1.0.0",
+  "description": "Pull the outline of a colour circle to gather a photo's colours toward a hue, push it in to take a colour away, or slide it round to turn one.",
+  "author": "Anthony Reimche",
+  "main": "dist/index.js",
+  "license": "GPL-3.0-or-later",
+  "categories": [
+    "Develop",
+    "Color"
+  ],
+  "keywords": [
+    "colour pull",
+    "color pull",
+    "colour wheel",
+    "hue",
+    "saturation",
+    "colour grading",
+    "monotone",
+    "palette",
+    "selective colour"
+  ],
+  "repository": "anthonyreimche/Colour-Pull",
+  "minAppVersion": "3.2.11",
+  "languages": {
+    "available": [
+      "fr",
+      "de",
+      "zh-Hans",
+      "zh-Hant"
+    ]
+  }
+}
