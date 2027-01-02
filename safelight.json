@@ -3,7 +3,7 @@
   "name": "Colour Pull",
   "version": "1.0.0",
   "description": "Pull the outline of a colour circle to gather a photo's colours toward a hue, push it in to take a colour away, or slide it round to turn one.",
-  "icon": "https://cdn.jsdelivr.net/gh/anthonyreimche/Colour-Pull@main/media/icon.jpg",
+  "icon": "https://cdn.jsdelivr.net/gh/anthonyreimche/Colour-Pull@main/media/icon-2.jpg",
   "author": "Anthony Reimche",
   "main": "dist/index.js",
   "license": "GPL-3.0-or-later",
